@@ -209,7 +209,6 @@ ggsave("figures/Bar_plot.png",
        units= "mm", 
        dpi = 300)
 
-
 #40. Esporta una tabella pulita (`.csv`)
 write.csv(dati_clean, "data/dati_clean.csv", row.names = FALSE) #esporto il dataset pulito in formato csv
 #41. Esporta una tabella riassuntiva.
