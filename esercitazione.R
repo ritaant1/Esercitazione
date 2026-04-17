@@ -175,7 +175,7 @@ per_barplot<-statistiche |>
   select(Specie, Peso_media, Forma_Becco) #seleziono solo le colonne che mi interessano
 
 bar_plot<-ggplot(per_barplot, aes(x = Forma_Becco, y = Peso_media)) + #il peso medio per forma del becco
-  geom_col(fill = "steelblue", width = 0.6) 
+  geom_col(fill = "steelblue", width = 0.5)
 
 
 
@@ -209,7 +209,8 @@ ggsave("figures/Bar_plot.png",
        units= "mm", 
        dpi = 300)
 
-#40. Esporta una tabella pulita (`.csv`).
+
+#40. Esporta una tabella pulita (`.csv`)
 write.csv(dati_clean, "data/dati_clean.csv", row.names = FALSE) #esporto il dataset pulito in formato csv
 #41. Esporta una tabella riassuntiva.
 write.csv(statistiche, "data/statistiche.csv", row.names = FALSE) #esporto la tabella con le statistiche per specie in formato csv
